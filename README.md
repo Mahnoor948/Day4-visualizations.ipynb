@@ -1,1 +1,2 @@
-# Day4-visualizations.ipynb
+Day4-Visualizations
+This project focuses on data visualization in Python using Matplotlib and Seaborn, demonstrating how to transform cleaned datasets into meaningful visual stories. It covers the basics of Matplotlib including line, bar, pie, and histogram charts, customization with labels, legends, colors, annotations, and creating subplots for comparisons. It also introduces Seaborn for high-level statistical plots such as countplots, boxplots, barplots, and heatmaps, highlighting how to choose the right chart for different types of data. As a hands-on challenge, the Titanic dataset is used to create a histogram with Matplotlib, a countplot with Seaborn, and a comparative subplot combining multiple variables.
